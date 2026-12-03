@@ -1,3 +1,4 @@
 pain, 
 lait,fruits,jus,
 riz.
+sucre

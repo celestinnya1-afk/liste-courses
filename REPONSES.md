@@ -10,7 +10,7 @@ réécrire l'historique. git revert ajoute un commit inverse : l'erreur est
 corrigée, mais l'historique reste intact et sûr pour tout le monde.
 
 # c) Différence entre git revert et git reset --hard ?
-git revert crée un nouveau commit qui annule les effets d'un commit précédent :
+git revert conserve tous les commits, crée un nouveau commit qui annule les effets d'un commit précédent :
 l'historique est conservé, donc c'est le plus approprié pour des commits déjà publiés.
 git reset --hard déplace la branche vers un ancien commit et écrase les
 fichiers du répertoire de travail : cela réécrit l'historique et fait perdre
